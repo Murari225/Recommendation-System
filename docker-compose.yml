@@ -1,0 +1,15 @@
+version: "3.11"
+
+services:
+  app:
+    build: .
+    image: shl-recommender:latest
+    ports:
+      - "8000:8000"
+    environment:
+      - PORT=8000
+      - GUNICORN_WORKERS=1
+      - GUNICORN_THREADS=4
+    volumes:
+      - ./data:/app/data:rw
+    restart: unless-stopped

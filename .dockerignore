@@ -1,0 +1,32 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+
+# Virtualenvs
+venv/
+.venv/
+env/
+
+# Editor/IDE
+.vscode/
+*.swp
+
+# Git
+.git
+.gitignore
+
+# Build/dist
+build/
+dist/
+*.egg-info
+
+# Large data / artifacts
+data/
+embeddings.npy
+nn_model.joblib
+metadata.csv
+
+# Logs
+*.log
